@@ -1,0 +1,71 @@
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.publicacion {
+    width: 500px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.encabezado-publicacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.info-usuario {
+    display: flex;
+    align-items: center;
+}
+
+.info-usuario i {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.texto-usuario {
+    color: gray;
+    font-size: 12px;
+}
+
+.imagen-publicacion {
+    width: 100%;
+    height: auto;
+}
+
+.iconos-interaccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.iconos-izquierda i {
+    font-size: 24px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.icono-derecha i {
+    font-size: 24px;
+    margin-left: auto;
+}
+
+
+.contenido-publicacion {
+    padding: 0 10px 10px 10px;
+}
+
+.contenido-publicacion p {
+    margin: 5px 0;
+    font-size: 14px;
+}
